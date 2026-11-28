@@ -7,5 +7,6 @@
         "**/Thumbs.db": true,
         ".mule": true
     },
-    "liveServer.settings.multiRootWorkspaceName": "my_webiste"
+    "liveServer.settings.multiRootWorkspaceName": "my_webiste",
+    "liveServer.settings.port": 5501
 }
